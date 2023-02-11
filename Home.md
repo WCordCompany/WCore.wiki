@@ -1,1 +1,1 @@
-Welcome to the WCore wiki!
+See here: [https://github.com/WCordCompany/WCore/wiki/About](https://github.com/WCordCompany/WCore/wiki/About)
